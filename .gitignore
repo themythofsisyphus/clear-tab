@@ -1,0 +1,11 @@
+node_modules/
+frontend/node_modules/
+backend/venv/
+.expo/
+dist/
+*.log
+.DS_Store
+.vscode/
+.env*
+__pycache__/
+*.pyc
